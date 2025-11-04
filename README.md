@@ -1,0 +1,2 @@
+# arrayMethods
+practicing array methods
